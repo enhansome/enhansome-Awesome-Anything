@@ -16,10 +16,10 @@
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
             "last_commit": "2024-09-18T17:46:55Z",
-            "open_issues": 599,
+            "open_issues": 600,
             "owner": "facebookresearch",
             "repo": "segment-anything",
-            "stars": 55202,
+            "stars": 55207,
             "topics": []
           },
           "first_seen": "2026-08-28T11:36:15.226Z"
@@ -82,7 +82,7 @@
             "open_issues": 310,
             "owner": "IDEA-Research",
             "repo": "Grounded-Segment-Anything",
-            "stars": 17800,
+            "stars": 17799,
             "topics": [
               "3d-whole-body-pose-estimation",
               "automatic-labeling-system",
@@ -112,7 +112,7 @@
             "open_issues": 60,
             "owner": "baaivision",
             "repo": "Painter",
-            "stars": 2596,
+            "stars": 2597,
             "topics": [
               "cvpr2023",
               "generalist-model",
@@ -192,7 +192,7 @@
             "open_issues": 27,
             "owner": "LogosIntelligenceLab",
             "repo": "Semantic-Segment-Anything",
-            "stars": 2302,
+            "stars": 2301,
             "topics": []
           },
           "first_seen": "2026-08-28T11:36:15.226Z"
@@ -610,7 +610,7 @@
             "open_issues": 41,
             "owner": "z-x-yang",
             "repo": "Segment-and-Track-Anything",
-            "stars": 3147,
+            "stars": 3148,
             "topics": [
               "interactive-segmentation",
               "segment-anything",
@@ -727,7 +727,7 @@
             "open_issues": 619,
             "owner": "CompVis",
             "repo": "stable-diffusion",
-            "stars": 73616,
+            "stars": 73613,
             "topics": []
           },
           "first_seen": "2026-08-28T11:36:15.226Z"
@@ -769,7 +769,7 @@
             "open_issues": 114,
             "owner": "geekyutao",
             "repo": "Inpaint-Anything",
-            "stars": 7741,
+            "stars": 7739,
             "topics": []
           },
           "first_seen": "2026-08-28T11:36:15.226Z"
@@ -811,7 +811,7 @@
             "open_issues": 45,
             "owner": "sail-sg",
             "repo": "EditAnything",
-            "stars": 3421,
+            "stars": 3420,
             "topics": []
           },
           "first_seen": "2026-08-28T11:36:15.226Z"
@@ -832,7 +832,7 @@
             "open_issues": 72,
             "owner": "continue-revolution",
             "repo": "sd-webui-segment-anything",
-            "stars": 3490,
+            "stars": 3488,
             "topics": [
               "segment-anything",
               "stable-diffusion",
@@ -1022,7 +1022,7 @@
             "open_issues": 9,
             "owner": "Anything-of-anything",
             "repo": "Anything-3D",
-            "stars": 1641,
+            "stars": 1640,
             "topics": [
               "3d",
               "computer-vision",
@@ -1119,10 +1119,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-13T21:19:23Z",
-            "open_issues": 334,
+            "open_issues": 332,
             "owner": "VainF",
             "repo": "Torch-Pruning",
-            "stars": 3375,
+            "stars": 3378,
             "topics": [
               "efficient-deep-learning",
               "llm",
@@ -1235,10 +1235,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2025-07-29T13:44:13Z",
-            "open_issues": 4359,
+            "open_issues": 4365,
             "owner": "microsoft",
             "repo": "JARVIS",
-            "stars": 25810,
+            "stars": 25822,
             "topics": [
               "deep-learning",
               "platform",
@@ -1263,7 +1263,7 @@
             "open_issues": 262,
             "owner": "chenfei-wu",
             "repo": "TaskMatrix",
-            "stars": 33877,
+            "stars": 33874,
             "topics": []
           },
           "first_seen": "2026-08-28T11:36:15.226Z"
@@ -1401,7 +1401,7 @@
             "open_issues": 19,
             "owner": "showlab",
             "repo": "Image2Paragraph",
-            "stars": 820,
+            "stars": 819,
             "topics": [
               "chatgpt",
               "gpt4",
@@ -1416,7 +1416,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T08:48:31.094Z",
+    "last_updated": "2026-12-01T16:23:12.456Z",
     "original_repository_info": {
       "archived": false,
       "description": "General AI methods for Anything: AnyObject, AnyGeneration, AnyModel, AnyTask, AnyX",
